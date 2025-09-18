@@ -42,7 +42,7 @@ ecommerce_server/
 
 ### 1️⃣ کلون کردن پروژه
 ```bash
-git clone https://github.com/your-repo/ecommerce_server.git
+git clone https://github.com/MohammadKarbalaie/ecommerce_server.git
 cd ecommerce_server
 ```
 
