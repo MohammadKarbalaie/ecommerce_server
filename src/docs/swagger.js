@@ -5,9 +5,9 @@ const options = {
   definition: {
     openapi: "3.0.0",
     info: {
-      title: " API سیستم مدیریت",
+      title: "فروشگاه  API سیستم مدیریت",
       version: "1.0.0",
-      description: "API مستندات برای یک سیستم کامل ",
+      description: "فروشگاه API مستندات برای یک سیستم کامل ",
     },
     servers: [{ url: "http://localhost:5000" }],
     components: {
